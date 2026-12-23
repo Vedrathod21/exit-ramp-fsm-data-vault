@@ -1,0 +1,159 @@
+[
+  {
+    "seq": 1,
+    "id": "0d915642-66eb-4b2b-af0f-be719c66c825",
+    "timestamp": "2026-12-23T09:22:55.798Z",
+    "action": "backup.created",
+    "actor": "local-operator",
+    "targetType": "backup",
+    "targetId": "snap-aab466b6-3b32-4277-95eb-d0da869ab1da",
+    "outcome": "success",
+    "details": {
+      "backupType": "full",
+      "changes": {
+        "added": 10,
+        "modified": 0,
+        "removed": 0,
+        "totalChanged": 10
+      }
+    },
+    "prevHash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "hash": "35d1c858b12efb25e8e0ba03a3e8e225ebfac2fc4447109a27f8776dd8cb8b91"
+  },
+  {
+    "seq": 2,
+    "id": "0f6001c4-62c9-4b9d-94ba-70061658a33a",
+    "timestamp": "2026-12-23T09:23:00.125Z",
+    "action": "security.origin_rejected",
+    "actor": "local-operator",
+    "targetType": "api",
+    "targetId": "/api/backups",
+    "outcome": "failure",
+    "details": {},
+    "prevHash": "35d1c858b12efb25e8e0ba03a3e8e225ebfac2fc4447109a27f8776dd8cb8b91",
+    "hash": "1b9a28b8143c72a61d86c69e394e8b7312394f98206abd8e2a18271617425454"
+  },
+  {
+    "seq": 3,
+    "id": "548f7d2e-c40e-4a4e-aeca-f0497872e59c",
+    "timestamp": "2026-12-23T09:29:01.224Z",
+    "action": "security.api_key_created",
+    "actor": "local-operator",
+    "targetType": "api_key",
+    "targetId": "key-54d66016-1742-4c4d-b5bb-e276629e65f4",
+    "outcome": "success",
+    "details": {
+      "label": "Smoke Test Key",
+      "scopes": [
+        "read",
+        "export"
+      ]
+    },
+    "prevHash": "1b9a28b8143c72a61d86c69e394e8b7312394f98206abd8e2a18271617425454",
+    "hash": "2051592c549af2549b9d7a5846a4a31ef361522c638fdc736f813fbb22156697"
+  },
+  {
+    "seq": 4,
+    "id": "41d4bf4b-8722-4f51-9277-ad801e7e7b56",
+    "timestamp": "2026-12-23T09:29:01.231Z",
+    "action": "security.api_key_revoked",
+    "actor": "local-operator",
+    "targetType": "api_key",
+    "targetId": "key-54d66016-1742-4c4d-b5bb-e276629e65f4",
+    "outcome": "success",
+    "details": {},
+    "prevHash": "2051592c549af2549b9d7a5846a4a31ef361522c638fdc736f813fbb22156697",
+    "hash": "7ee7ee2564374fb2a1c8fbb2676dba54518484d91e9f363e85cd5f3ef2af63e5"
+  },
+  {
+    "seq": 5,
+    "id": "fa1c60e5-2ad2-4703-9560-5a8c8df8c744",
+    "timestamp": "2026-12-23T09:29:01.257Z",
+    "action": "report.downloaded",
+    "actor": "local-operator",
+    "targetType": "report",
+    "targetId": "master.docx",
+    "outcome": "success",
+    "details": {
+      "bytes": 9029
+    },
+    "prevHash": "7ee7ee2564374fb2a1c8fbb2676dba54518484d91e9f363e85cd5f3ef2af63e5",
+    "hash": "9ae822fc601883038779d64229efec179056a463a3db0e8167b1372581002f02"
+  },
+  {
+    "seq": 6,
+    "id": "b2f0bbde-a5a0-4516-aeec-434399bfc01a",
+    "timestamp": "2026-12-23T09:29:01.270Z",
+    "action": "report.downloaded",
+    "actor": "local-operator",
+    "targetType": "report",
+    "targetId": "master.pdf",
+    "outcome": "success",
+    "details": {
+      "bytes": 5672
+    },
+    "prevHash": "9ae822fc601883038779d64229efec179056a463a3db0e8167b1372581002f02",
+    "hash": "db90de1185bfee3477a768926026fb6f5b2e0a0ae8a9a7e56455fb1e2598fcd8"
+  },
+  {
+    "seq": 7,
+    "id": "e0a64bf2-b2ab-4ab6-9aca-709b9f0ac766",
+    "timestamp": "2026-12-23T09:29:01.278Z",
+    "action": "package.import_failed",
+    "actor": "local-operator",
+    "targetType": "package",
+    "targetId": "smoke-bad-pkg",
+    "outcome": "failure",
+    "details": {
+      "error": "Package validation failed (1 corrupted, 0 missing, 1 invalid JSON). Import aborted."
+    },
+    "prevHash": "db90de1185bfee3477a768926026fb6f5b2e0a0ae8a9a7e56455fb1e2598fcd8",
+    "hash": "8341a30d0228a1a6dad60477d35b91d197a414ce0cca072bd02072fc6f783f59"
+  },
+  {
+    "seq": 8,
+    "id": "ef20c898-285b-4f10-a6f9-7ce40d2c4a7f",
+    "timestamp": "2026-12-23T09:34:03.695Z",
+    "action": "package.signed",
+    "actor": "local-operator",
+    "targetType": "package",
+    "targetId": "exitramp-demo-migration-package",
+    "outcome": "success",
+    "details": {
+      "algorithm": "SHA-256-FINGERPRINT",
+      "keyConfigured": false
+    },
+    "prevHash": "8341a30d0228a1a6dad60477d35b91d197a414ce0cca072bd02072fc6f783f59",
+    "hash": "4ee4d242b01ff825c9fbc1451b5f6238b3ed0ed5bb1384b9cd4e6e059871b589"
+  },
+  {
+    "seq": 9,
+    "id": "6cdcf931-c15a-441c-bf46-1227c44180fb",
+    "timestamp": "2026-12-23T09:34:03.703Z",
+    "action": "report.downloaded",
+    "actor": "local-operator",
+    "targetType": "report",
+    "targetId": "master.docx",
+    "outcome": "success",
+    "details": {
+      "bytes": 10063
+    },
+    "prevHash": "4ee4d242b01ff825c9fbc1451b5f6238b3ed0ed5bb1384b9cd4e6e059871b589",
+    "hash": "cea5c6290b9a9af2ccd4b2fc58ebf24c3d9c86403252825e7b7b0bf5b9d58911"
+  },
+  {
+    "seq": 10,
+    "id": "fb8207fc-d2a6-4f50-ab70-2ca8748c0f05",
+    "timestamp": "2026-12-23T09:34:03.710Z",
+    "action": "report.downloaded",
+    "actor": "local-operator",
+    "targetType": "report",
+    "targetId": "master.pdf",
+    "outcome": "success",
+    "details": {
+      "bytes": 6555
+    },
+    "prevHash": "cea5c6290b9a9af2ccd4b2fc58ebf24c3d9c86403252825e7b7b0bf5b9d58911",
+    "hash": "b6a39086905bccee718f95ce667f1f1991fea454d9e9391e9f01d33f2c8fd10e"
+  }
+]

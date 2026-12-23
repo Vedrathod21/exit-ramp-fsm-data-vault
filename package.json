@@ -5,10 +5,11 @@
   "main": "lib/vault.js",
   "scripts": {
     "dev": "node server.js",
-    "build": "node --check server.js && node --check lib/vault.js && node --check lib/migration-package.js && node --check lib/sample-data.js && node --check lib/run-demo.js && node --check lib/run-tests.js",
-    "lint": "node --check server.js && node --check lib/vault.js && node --check lib/migration-package.js && node --check lib/sample-data.js",
+    "build": "node --check server.js && node --check api/index.js && node --check lib/vault.js && node --check lib/migration-package.js && node --check lib/sample-data.js && node --check lib/run-demo.js && node --check lib/run-tests.js && node --check lib/audit-log.js && node --check lib/backup-engine.js && node --check lib/backup-scheduler.js && node --check lib/connectors.js && node --check lib/migration-intelligence.js && node --check lib/field-mapper.js && node --check lib/package-importer.js && node --check lib/package-signer.js && node --check lib/intelligence-assistant.js && node --check lib/security-center.js && node --check lib/report-generator.js && node --check lib/enterprise-tests.js",
+    "lint": "node --check server.js && node --check api/index.js && node --check lib/vault.js && node --check lib/migration-package.js && node --check lib/audit-log.js && node --check lib/backup-engine.js && node --check lib/backup-scheduler.js && node --check lib/connectors.js && node --check lib/migration-intelligence.js && node --check lib/field-mapper.js && node --check lib/package-importer.js && node --check lib/package-signer.js && node --check lib/intelligence-assistant.js && node --check lib/security-center.js && node --check lib/report-generator.js",
     "demo": "node lib/run-demo.js",
     "test": "node lib/run-tests.js",
+    "test:enterprise": "node lib/enterprise-tests.js",
     "start": "node server.js"
   },
   "keywords": ["fsm", "field-service", "data-portability", "backup", "migration", "vendor-neutral", "cloud-dynasty", "exitramp"],

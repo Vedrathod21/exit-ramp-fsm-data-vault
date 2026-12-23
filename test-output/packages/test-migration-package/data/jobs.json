@@ -1,0 +1,71 @@
+[
+  {
+    "id": "c79d6610-56d1-4abd-8493-da4d64bb7cb5",
+    "type": "job",
+    "vaultVersion": "1.0.0",
+    "createdAt": "2026-12-22T09:42:44.494Z",
+    "updatedAt": "2026-12-23T09:42:44.494Z",
+    "sourceSystem": "LegacyFSM-Pro",
+    "sourceId": "WO-77821",
+    "number": "WO-77821",
+    "title": "HVAC Preventive Maintenance — Building A",
+    "status": "completed",
+    "priority": "medium",
+    "description": "Quarterly PM on rooftop units 1–4. Replace filters, check refrigerant levels.",
+    "customerId": "d9de2a80-6ce0-4568-9289-8a2e91d18298",
+    "location": {
+      "line1": "1200 Horizon Parkway",
+      "city": "Austin",
+      "state": "TX",
+      "postalCode": "78701",
+      "country": "US",
+      "lat": 30.2672,
+      "lng": -97.7431
+    },
+    "scheduledStart": "2026-12-22T09:42:44.494Z",
+    "scheduledEnd": "2026-12-22T09:42:44.494Z",
+    "actualStart": "2026-12-22T09:42:44.494Z",
+    "actualEnd": "2026-12-23T09:42:44.494Z",
+    "formIds": [
+      "01f4b173-30c3-458e-afe8-42aac396b967"
+    ],
+    "mediaIds": [
+      "1b5f1c8b-2b54-4ae2-bfc4-3445ee7475e0",
+      "734851b2-d985-4a24-9f2f-ed89d2fce289"
+    ],
+    "communicationIds": [
+      "99fa84fd-4066-43fc-90ec-35fac3efbe91"
+    ],
+    "customFields": {
+      "equipmentIds": [
+        "RTU-01",
+        "RTU-02",
+        "RTU-03",
+        "RTU-04"
+      ],
+      "contractId": "SVC-2024-Aether"
+    }
+  },
+  {
+    "id": "05a20ebc-47a1-471c-a621-db4ff4fe97cf",
+    "type": "job",
+    "vaultVersion": "1.0.0",
+    "createdAt": "2026-12-23T09:42:44.494Z",
+    "updatedAt": "2026-12-23T09:42:44.494Z",
+    "sourceSystem": "LegacyFSM-Pro",
+    "sourceId": "WO-77890",
+    "number": "WO-77890",
+    "title": "Emergency Generator Inspection",
+    "status": "scheduled",
+    "priority": "high",
+    "description": "Load bank test and fuel system inspection.",
+    "customerId": "f17c8a13-d6cb-43b5-867f-ce8808190ad5",
+    "scheduledStart": "2026-12-24T09:42:44.494Z",
+    "scheduledEnd": "2026-12-24T13:42:44.494Z",
+    "customFields": {
+      "equipmentIds": [
+        "GEN-MAIN-01"
+      ]
+    }
+  }
+]

@@ -1,0 +1,62 @@
+{
+  "packageId": "ff572eae-a712-4386-8ad9-82528509d766",
+  "packageVersion": "1.0.0",
+  "createdAt": "2026-12-23T09:42:44.495Z",
+  "product": "EXITRAMP FSM DATA VAULT",
+  "brand": "Cloud Dynasty",
+  "tagline": "Beyond Boundaries. Beyond Time.",
+  "sourceSystem": "LegacyFSM-Pro",
+  "targetHint": "Test Target",
+  "entityCounts": {
+    "jobs": 2,
+    "customers": 2,
+    "forms": 1,
+    "media": 2,
+    "communications": 2
+  },
+  "mediaIncluded": true,
+  "strictMedia": false,
+  "schemaVersion": "2024.12.exitramp.1",
+  "files": {
+    "jobs": "data/jobs.json",
+    "customers": "data/customers.json",
+    "forms": "data/forms.json",
+    "communications": "data/communications.json",
+    "mediaIndex": "data/media-index.json",
+    "mediaFolder": "media/",
+    "snapshot": "data/snapshot.json"
+  },
+  "integrityReport": {
+    "complete": false,
+    "missingMediaCount": 2,
+    "placeholderMediaCount": 2,
+    "missingMedia": [
+      {
+        "id": "1b5f1c8b-2b54-4ae2-bfc4-3445ee7475e0",
+        "filename": "rtu-01-before.jpg",
+        "mimeType": "image/jpeg",
+        "reason": "Original binary file not available on disk"
+      },
+      {
+        "id": "734851b2-d985-4a24-9f2f-ed89d2fce289",
+        "filename": "rtu-01-after.jpg",
+        "mimeType": "image/jpeg",
+        "reason": "Original binary file not available on disk"
+      }
+    ],
+    "placeholderMedia": [
+      "media/rtu-01-before.jpg",
+      "media/rtu-01-after.jpg"
+    ]
+  },
+  "checksums": {
+    "data/jobs.json": "3d88e2d3468527cb33e4ca9835bc1d47e6c863640ef7f7f7e7b784aaf585de1e",
+    "data/customers.json": "68eb69c11211d5e314cdb4baac2e9cc42ea61a1d78c171288d1fac119d8125e3",
+    "data/forms.json": "fe0a7c62af476508cde365008a3ef991d09b21bb822d6db8ddcecc43211e20b2",
+    "data/communications.json": "a4b4f227860253cc662f984cdfc25131fd05ef671e3b83f1a17e2c198e3b7edd",
+    "data/media-index.json": "32af7bc32b7471f89f7f3a61b519d506f6d73b11e0c019d1264dff2e103a834c",
+    "data/snapshot.json": "c81fc234da8f984f86aa9ba548440931446a9861e1bb7b8bdd3034ab9326b584",
+    "media/rtu-01-before.jpg": "4e6d2670b759fd7ed463f598779921305d504638531b0aeaa210d0b7bdf65ada",
+    "media/rtu-01-after.jpg": "4eceb2d667a8e5c4c693ad0a11fea908a1df809e177e89f72bf61b99bf668ca9"
+  }
+}

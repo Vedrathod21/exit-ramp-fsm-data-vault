@@ -1,0 +1,101 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 3845 >>
+stream
+BT /F2 20 Tf 0.78 0.66 0.42 rg 54 740 Td (EXITRAMP FSM DATA VAULT) Tj ET
+BT /F1 12 Tf 0.19 0.36 0.57 rg 54 715 Td (Cloud Dynasty - Master Enterprise Report) Tj ET
+BT /F1 10 Tf 0.40 0.31 0.63 rg 54 698 Td (Beyond Boundaries. Beyond Time.) Tj ET
+BT /F2 13 Tf 0.19 0.36 0.57 rg 54 668 Td (1. Executive Summary) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 650 Td (Product: EXITRAMP FSM DATA VAULT \(Cloud Dynasty   Beyond Boundaries. Beyond Time.\)) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 635 Td (Schema Version: 2024.12.exitramp.1) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 620 Td (Generated: 2026-12-23T09:33:51.288Z) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 605 Td (Mission: Vendor-neutral continuous backup, media preservation, and one-click migration) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 590 Td (packages eliminating Field Service Management lock-in.) Tj ET
+BT /F2 13 Tf 0.19 0.36 0.57 rg 54 562 Td (2. Live Vault Inventory & Readiness) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 544 Td (Jobs / Work Orders: 2) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 529 Td (Customers / Accounts: 2) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 514 Td (Forms & Checklists: 1) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 499 Td (Media Assets: 3 \(2718002 bytes\)) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 484 Td (Customer Communications: 2) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 469 Td (Migration Readiness Score: 90 / 100) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 454 Td (- Customer referential integrity: 20/20 pts \(2/2\)) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 439 Td (- Jobs with structured forms: 10/20 pts \(1/2\)) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 424 Td (- Media records with original binaries: 20/20 pts \(3/3\)) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 409 Td (- Media records with SHA-256 digests: 20/20 pts \(3/3\)) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 394 Td (- Zero duplicate job numbers or emails: 20/20 pts \(1/1\)) Tj ET
+BT /F2 13 Tf 0.19 0.36 0.57 rg 54 366 Td (3. Backup, Integrity & Audit Status) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 348 Td (Stored Backup Snapshots: 1 \(10278 bytes\)) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 333 Td (All Snapshots Verified \(SHA-256\): YES) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 318 Td (Migration Packages Built: 1) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 303 Td (Audit Log Chain Valid: YES \(7 event\(s\)\)) Tj ET
+BT /F2 13 Tf 0.19 0.36 0.57 rg 54 275 Td (4. Universal FSM Connector SDK Registry) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 257 Td (Total Modular Adapters: 8) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 242 Td (Live Credentials Configured: 0) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 227 Td (- Jobber \(OAuth 2.0\)   Export normalization active; live API awaiting credentials.) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 212 Td (- ServiceTitan \(OAuth 2.0 Client Credentials\)   Export normalization active; live API) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 197 Td (awaiting credentials.) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 182 Td (- Housecall Pro \(OAuth 2.0 / API Key\)   Export normalization active; live API awaiting) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 167 Td (credentials.) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 152 Td (- FieldEdge \(API Key\)   Export normalization active; live API awaiting credentials.) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 137 Td (- Service Fusion \(OAuth 2.0\)   Export normalization active; live API awaiting credentials.) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 122 Td (- Salesforce Field Service \(OAuth 2.0 Connected App\)   Export normalization active; live) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 107 Td (API awaiting credentials.) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 92 Td (- Dynamics 365 Field Service \(OAuth 2.0 \(Entra ID\)\)   Export normalization active; live) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 77 Td (API awaiting credentials.) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 1824 >>
+stream
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 740 Td (- Zoho FSM \(OAuth 2.0\)   Export normalization active; live API awaiting credentials.) Tj ET
+BT /F2 13 Tf 0.19 0.36 0.57 rg 54 712 Td (5. Security Safeguards & Roadmap) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 694 Td (Enforced runtime controls: path confinement, upload MIME/size allowlist, same-origin write) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 679 Td (guard, sliding-window rate limiting, CSV formula neutralization, SHA-256 hashed API keys,) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 664 Td (and hash-chained audit logging.) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 649 Td (Production roadmap: PostgreSQL multi-tenant schema \(blueprint ready in) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 634 Td (docs/schema-postgresql.sql\), S3/GCS object storage, Firebase Auth / SSO / RBAC / MFA, live) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 619 Td (vendor OAuth connectors, optional AI assistant with human approval, and commercial billing) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 604 Td (integration.) Tj ET
+BT /F2 13 Tf 0.19 0.36 0.57 rg 54 576 Td (6. Automation, Mapping & Package Signing) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 558 Td (Automated Backup Scheduler: MANUAL MODE \(configurable in Backup Center\)) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 543 Td (Custom Field Mapper: Automatic alias detection and operator-editable source-to-target) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 528 Td (transformation active.) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 513 Td (Package Signing: Deterministic SHA-256 fingerprinting active \(unsigned fingerprint mode\).) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 498 Td (System Health Diagnostics: Live Node runtime metrics, memory, storage, and subsystem) Tj ET
+BT /F1 10 Tf 0.12 0.14 0.18 rg 54 483 Td (checks exposed via /api/system/health.) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000004163 00000 n 
+0000004299 00000 n 
+0000006175 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+6311
+%%EOF

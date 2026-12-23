@@ -27,7 +27,16 @@
   --cd-heading: "Cormorant Garamond", serif;
   --cd-display: "Instrument Serif", serif;
   --cd-body: "Manrope", sans-serif;
+  --cd-nav: "Space Grotesk", sans-serif;
   --cd-label: "IBM Plex Mono", monospace;
+
+  /* Signature Surfaces & Gradients */
+  --cd-glass: rgba(8, 15, 29, 0.78);
+  --cd-grad-night: linear-gradient(180deg, #030509 0%, #080F1D 100%);
+  --cd-grad-platinum: linear-gradient(135deg, #AAB7C8 0%, #D9E0E8 100%);
+  --cd-grad-gold-fade: linear-gradient(135deg, rgba(200, 169, 107, 0.35) 0%, rgba(3, 5, 9, 0) 100%);
+  --cd-grad-cosmic: linear-gradient(135deg, #315D91 0%, #6550A0 100%);
+  --cd-grad-ivory: linear-gradient(135deg, #F4F3EF 0%, #D9E0E8 100%);
 
   /* Layout */
   --cd-radius: 14px;
@@ -38,3 +47,4 @@
   --cd-transition: 400ms ease;
   --cd-shadow: 0 20px 60px #00000055;
 }
+

@@ -52,7 +52,7 @@
       "type": "job",
       "vaultVersion": "1.0.0",
       "createdAt": "2026-12-23T09:00:32.844Z",
-      "updatedAt": "2026-12-23T09:00:32.845Z",
+      "updatedAt": "2026-12-23T09:18:40.838Z",
       "sourceSystem": "LegacyFSM-Pro",
       "sourceId": "WO-77890",
       "number": "WO-77890",
@@ -67,7 +67,10 @@
         "equipmentIds": [
           "GEN-MAIN-01"
         ]
-      }
+      },
+      "mediaIds": [
+        "6e456ce5-4d59-4052-b46a-28a6db6de71a"
+      ]
     }
   ],
   "customers": [
@@ -169,33 +172,53 @@
       "type": "media",
       "vaultVersion": "1.0.0",
       "createdAt": "2026-12-22T09:00:32.844Z",
-      "updatedAt": "2026-12-23T09:00:32.845Z",
+      "updatedAt": "2026-12-23T09:18:40.833Z",
       "sourceSystem": "LegacyFSM-Pro",
       "jobId": "44245384-cde3-4240-b9fd-8a1ffc305d41",
       "filename": "rtu-01-before.jpg",
       "mimeType": "image/jpeg",
-      "sizeBytes": 2456789,
-      "packagePath": "",
+      "sizeBytes": 935971,
+      "packagePath": "/app/applet/demo-output/vault/media/rtu-01-before.jpg",
       "caption": "RTU-01 before filter change",
       "capturedAt": "2026-12-22T09:00:32.844Z",
-      "capturedBy": "tech.jordan@field.example"
+      "capturedBy": "tech.jordan@field.example",
+      "checksumSha256": "0507822dab52fbaf7ae540832d9868ec6e1a3b429d6e1565de0bef5df6ddab5b"
     },
     {
       "id": "f2231c4c-a307-4f90-a0da-4192169e9ec1",
       "type": "media",
       "vaultVersion": "1.0.0",
       "createdAt": "2026-12-23T09:00:32.844Z",
-      "updatedAt": "2026-12-23T09:00:32.845Z",
+      "updatedAt": "2026-12-23T09:18:40.835Z",
       "sourceSystem": "LegacyFSM-Pro",
       "jobId": "44245384-cde3-4240-b9fd-8a1ffc305d41",
       "formId": "9577cf36-8dc2-4936-8dbf-132eb6a29440",
       "filename": "rtu-01-after.jpg",
       "mimeType": "image/jpeg",
-      "sizeBytes": 2234567,
-      "packagePath": "",
+      "sizeBytes": 885862,
+      "packagePath": "/app/applet/demo-output/vault/media/rtu-01-after.jpg",
       "caption": "RTU-01 after filter change",
       "capturedAt": "2026-12-23T09:00:32.844Z",
-      "capturedBy": "tech.jordan@field.example"
+      "capturedBy": "tech.jordan@field.example",
+      "checksumSha256": "bb8c8f0917edf7ef5f5093d7ddfbca6dd6febcc08660b624ecd776e00234c9c9"
+    },
+    {
+      "jobId": "d0e627bb-55ba-49f6-9374-7ae018e94bb3",
+      "customerId": "f93a07d1-1dfd-4e69-88f1-a141b9ea32be",
+      "sourceSystem": "LegacyFSM-Pro",
+      "filename": "gen-main-01.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 896169,
+      "checksumSha256": "87f7ead2a69b7d845d8d5aedba62aa6701ed451a9db878b0aa0f67992db502a5",
+      "packagePath": "/app/applet/demo-output/vault/media/gen-main-01.jpg",
+      "caption": "GEN-MAIN-01 open enclosure inspection",
+      "capturedAt": "2026-12-23T09:18:40.837Z",
+      "capturedBy": "tech.morgan@field.example",
+      "type": "media",
+      "vaultVersion": "1.0.0",
+      "createdAt": "2026-12-23T09:18:40.837Z",
+      "updatedAt": "2026-12-23T09:18:40.837Z",
+      "id": "6e456ce5-4d59-4052-b46a-28a6db6de71a"
     }
   ],
   "communications": [
@@ -235,5 +258,19 @@
       "status": "sent"
     }
   ],
-  "snapshots": []
+  "snapshots": [
+    {
+      "id": "fe74ff36-b114-4724-b1f5-9ef5840d81c7",
+      "createdAt": "2026-12-23T09:18:45.791Z",
+      "sourceSystem": "LegacyFSM-Pro",
+      "entityCounts": {
+        "jobs": 2,
+        "customers": 2,
+        "forms": 1,
+        "media": 3,
+        "communications": 2
+      },
+      "notes": "Full vault content for migration package"
+    }
+  ]
 }

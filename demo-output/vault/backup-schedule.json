@@ -1,0 +1,14 @@
+{
+  "enabled": false,
+  "intervalMinutes": 60,
+  "backupType": "incremental",
+  "maxRetries": 2,
+  "sourceSystem": "Multi-Source Vault",
+  "nextRunAt": null,
+  "lastRunAt": null,
+  "lastStatus": "idle",
+  "lastError": null,
+  "consecutiveFailures": 0,
+  "runHistory": [],
+  "notifications": []
+}

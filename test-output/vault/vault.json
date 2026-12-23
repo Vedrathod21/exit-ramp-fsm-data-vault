@@ -1,0 +1,17 @@
+{
+  "jobs": [],
+  "customers": [
+    {
+      "id": "persist-c1",
+      "name": "Persisted Customer",
+      "type": "customer",
+      "vaultVersion": "1.0.0",
+      "createdAt": "2026-12-23T09:42:44.492Z",
+      "updatedAt": "2026-12-23T09:42:44.492Z"
+    }
+  ],
+  "forms": [],
+  "media": [],
+  "communications": [],
+  "snapshots": []
+}
