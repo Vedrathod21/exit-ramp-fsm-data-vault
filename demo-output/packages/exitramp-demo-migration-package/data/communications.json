@@ -1,0 +1,37 @@
+[
+  {
+    "id": "8a93aacd-36b4-442e-87a4-06ac6b4cb5a9",
+    "type": "communication",
+    "vaultVersion": "1.0.0",
+    "createdAt": "2026-12-22T09:01:13.784Z",
+    "updatedAt": "2026-12-23T09:01:13.785Z",
+    "sourceSystem": "LegacyFSM-Pro",
+    "channel": "email",
+    "direction": "outbound",
+    "jobId": "7f346c64-867e-4aec-bf3f-5a2e15791563",
+    "customerId": "2c472784-52f8-46c9-9621-44ca3f0e4346",
+    "subject": "Scheduled: HVAC PM — Building A (WO-77821)",
+    "body": "Dear Aether team,\n\nThis confirms our technician will arrive tomorrow between 08:00–12:00 for quarterly HVAC preventive maintenance on Building A rooftop units.\n\nPlease ensure roof access is available.\n\nRegards,\nField Operations",
+    "from": "ops@service-provider.example",
+    "to": [
+      "ops@aether-industrial.example"
+    ],
+    "sentAt": "2026-12-22T09:01:13.784Z",
+    "status": "delivered"
+  },
+  {
+    "id": "e2afeae8-ead5-4ddb-b122-385483bd1abe",
+    "type": "communication",
+    "vaultVersion": "1.0.0",
+    "createdAt": "2026-12-23T09:01:13.784Z",
+    "updatedAt": "2026-12-23T09:01:13.785Z",
+    "sourceSystem": "LegacyFSM-Pro",
+    "channel": "note",
+    "direction": "internal",
+    "jobId": "7f346c64-867e-4aec-bf3f-5a2e15791563",
+    "customerId": "2c472784-52f8-46c9-9621-44ca3f0e4346",
+    "body": "Customer requested digital copy of completed checklist. Form submitted and photos attached.",
+    "sentAt": "2026-12-23T09:01:13.784Z",
+    "status": "sent"
+  }
+]

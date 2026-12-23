@@ -1,0 +1,35 @@
+[
+  {
+    "id": "cc451c55-cd1d-4f23-a83c-72278473eb88",
+    "type": "media",
+    "vaultVersion": "1.0.0",
+    "createdAt": "2026-12-22T09:01:13.784Z",
+    "updatedAt": "2026-12-23T09:01:13.785Z",
+    "sourceSystem": "LegacyFSM-Pro",
+    "jobId": "7f346c64-867e-4aec-bf3f-5a2e15791563",
+    "filename": "rtu-01-before.jpg",
+    "mimeType": "image/jpeg",
+    "sizeBytes": 2456789,
+    "packagePath": "",
+    "caption": "RTU-01 before filter change",
+    "capturedAt": "2026-12-22T09:01:13.784Z",
+    "capturedBy": "tech.jordan@field.example"
+  },
+  {
+    "id": "7cb93c99-5e21-4f99-90c0-ccb183703286",
+    "type": "media",
+    "vaultVersion": "1.0.0",
+    "createdAt": "2026-12-23T09:01:13.784Z",
+    "updatedAt": "2026-12-23T09:01:13.785Z",
+    "sourceSystem": "LegacyFSM-Pro",
+    "jobId": "7f346c64-867e-4aec-bf3f-5a2e15791563",
+    "formId": "7793463f-9135-42ee-9719-151045ca50e4",
+    "filename": "rtu-01-after.jpg",
+    "mimeType": "image/jpeg",
+    "sizeBytes": 2234567,
+    "packagePath": "",
+    "caption": "RTU-01 after filter change",
+    "capturedAt": "2026-12-23T09:01:13.784Z",
+    "capturedBy": "tech.jordan@field.example"
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "2c472784-52f8-46c9-9621-44ca3f0e4346",
+    "type": "customer",
+    "vaultVersion": "1.0.0",
+    "createdAt": "2026-12-21T09:01:13.784Z",
+    "updatedAt": "2026-12-23T09:01:13.785Z",
+    "sourceSystem": "LegacyFSM-Pro",
+    "sourceId": "CUST-1001",
+    "name": "Aether Industrial Solutions",
+    "email": "ops@aether-industrial.example",
+    "phone": "+1-555-0101",
+    "addresses": [
+      {
+        "line1": "1200 Horizon Parkway",
+        "city": "Austin",
+        "state": "TX",
+        "postalCode": "78701",
+        "country": "US",
+        "lat": 30.2672,
+        "lng": -97.7431
+      }
+    ],
+    "notes": "Preferred morning appointments. Key account."
+  },
+  {
+    "id": "9febfc1a-1d53-4b3e-bfe7-245a167c2167",
+    "type": "customer",
+    "vaultVersion": "1.0.0",
+    "createdAt": "2026-12-21T09:01:13.784Z",
+    "updatedAt": "2026-12-23T09:01:13.785Z",
+    "sourceSystem": "LegacyFSM-Pro",
+    "sourceId": "CUST-1042",
+    "name": "Nebula Logistics LLC",
+    "email": "fleet@nebula-logistics.example",
+    "phone": "+1-555-0199",
+    "addresses": [
+      {
+        "line1": "88 Celestial Drive",
+        "city": "Denver",
+        "state": "CO",
+        "postalCode": "80202",
+        "country": "US"
+      }
+    ]
+  }
+]

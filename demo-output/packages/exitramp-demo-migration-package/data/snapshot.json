@@ -1,0 +1,13 @@
+{
+  "id": "5f58b630-ca69-48e4-9c54-94be6a6439c6",
+  "createdAt": "2026-12-23T09:01:13.786Z",
+  "sourceSystem": "LegacyFSM-Pro",
+  "entityCounts": {
+    "jobs": 2,
+    "customers": 2,
+    "forms": 1,
+    "media": 2,
+    "communications": 2
+  },
+  "notes": "Full vault content for migration package"
+}

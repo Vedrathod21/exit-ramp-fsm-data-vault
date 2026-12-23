@@ -1,0 +1,239 @@
+{
+  "jobs": [
+    {
+      "id": "44245384-cde3-4240-b9fd-8a1ffc305d41",
+      "type": "job",
+      "vaultVersion": "1.0.0",
+      "createdAt": "2026-12-22T09:00:32.844Z",
+      "updatedAt": "2026-12-23T09:00:32.845Z",
+      "sourceSystem": "LegacyFSM-Pro",
+      "sourceId": "WO-77821",
+      "number": "WO-77821",
+      "title": "HVAC Preventive Maintenance — Building A",
+      "status": "completed",
+      "priority": "medium",
+      "description": "Quarterly PM on rooftop units 1–4. Replace filters, check refrigerant levels.",
+      "customerId": "5d40d4b6-36ff-44cd-a9b2-cd0324fcf820",
+      "location": {
+        "line1": "1200 Horizon Parkway",
+        "city": "Austin",
+        "state": "TX",
+        "postalCode": "78701",
+        "country": "US",
+        "lat": 30.2672,
+        "lng": -97.7431
+      },
+      "scheduledStart": "2026-12-22T09:00:32.844Z",
+      "scheduledEnd": "2026-12-22T09:00:32.844Z",
+      "actualStart": "2026-12-22T09:00:32.844Z",
+      "actualEnd": "2026-12-23T09:00:32.844Z",
+      "formIds": [
+        "9577cf36-8dc2-4936-8dbf-132eb6a29440"
+      ],
+      "mediaIds": [
+        "0f2fd50e-2a71-481e-a99a-7ee717be9c15",
+        "f2231c4c-a307-4f90-a0da-4192169e9ec1"
+      ],
+      "communicationIds": [
+        "680be802-8c89-4d34-809d-065a68cc2bdb"
+      ],
+      "customFields": {
+        "equipmentIds": [
+          "RTU-01",
+          "RTU-02",
+          "RTU-03",
+          "RTU-04"
+        ],
+        "contractId": "SVC-2024-Aether"
+      }
+    },
+    {
+      "id": "d0e627bb-55ba-49f6-9374-7ae018e94bb3",
+      "type": "job",
+      "vaultVersion": "1.0.0",
+      "createdAt": "2026-12-23T09:00:32.844Z",
+      "updatedAt": "2026-12-23T09:00:32.845Z",
+      "sourceSystem": "LegacyFSM-Pro",
+      "sourceId": "WO-77890",
+      "number": "WO-77890",
+      "title": "Emergency Generator Inspection",
+      "status": "scheduled",
+      "priority": "high",
+      "description": "Load bank test and fuel system inspection.",
+      "customerId": "f93a07d1-1dfd-4e69-88f1-a141b9ea32be",
+      "scheduledStart": "2026-12-24T09:00:32.844Z",
+      "scheduledEnd": "2026-12-24T13:00:32.844Z",
+      "customFields": {
+        "equipmentIds": [
+          "GEN-MAIN-01"
+        ]
+      }
+    }
+  ],
+  "customers": [
+    {
+      "id": "5d40d4b6-36ff-44cd-a9b2-cd0324fcf820",
+      "type": "customer",
+      "vaultVersion": "1.0.0",
+      "createdAt": "2026-12-21T09:00:32.844Z",
+      "updatedAt": "2026-12-23T09:00:32.845Z",
+      "sourceSystem": "LegacyFSM-Pro",
+      "sourceId": "CUST-1001",
+      "name": "Aether Industrial Solutions",
+      "email": "ops@aether-industrial.example",
+      "phone": "+1-555-0101",
+      "addresses": [
+        {
+          "line1": "1200 Horizon Parkway",
+          "city": "Austin",
+          "state": "TX",
+          "postalCode": "78701",
+          "country": "US",
+          "lat": 30.2672,
+          "lng": -97.7431
+        }
+      ],
+      "notes": "Preferred morning appointments. Key account."
+    },
+    {
+      "id": "f93a07d1-1dfd-4e69-88f1-a141b9ea32be",
+      "type": "customer",
+      "vaultVersion": "1.0.0",
+      "createdAt": "2026-12-21T09:00:32.844Z",
+      "updatedAt": "2026-12-23T09:00:32.845Z",
+      "sourceSystem": "LegacyFSM-Pro",
+      "sourceId": "CUST-1042",
+      "name": "Nebula Logistics LLC",
+      "email": "fleet@nebula-logistics.example",
+      "phone": "+1-555-0199",
+      "addresses": [
+        {
+          "line1": "88 Celestial Drive",
+          "city": "Denver",
+          "state": "CO",
+          "postalCode": "80202",
+          "country": "US"
+        }
+      ]
+    }
+  ],
+  "forms": [
+    {
+      "id": "9577cf36-8dc2-4936-8dbf-132eb6a29440",
+      "type": "form",
+      "vaultVersion": "1.0.0",
+      "createdAt": "2026-12-22T09:00:32.844Z",
+      "updatedAt": "2026-12-23T09:00:32.845Z",
+      "sourceSystem": "LegacyFSM-Pro",
+      "formTemplateName": "HVAC PM Checklist v3",
+      "jobId": "44245384-cde3-4240-b9fd-8a1ffc305d41",
+      "customerId": "5d40d4b6-36ff-44cd-a9b2-cd0324fcf820",
+      "status": "submitted",
+      "submittedAt": "2026-12-23T09:00:32.844Z",
+      "submittedBy": "tech.jordan@field.example",
+      "fields": [
+        {
+          "key": "filter_condition",
+          "label": "Filter Condition",
+          "type": "select",
+          "value": "Good",
+          "required": true
+        },
+        {
+          "key": "refrigerant_ok",
+          "label": "Refrigerant Levels OK",
+          "type": "boolean",
+          "value": true,
+          "required": true
+        },
+        {
+          "key": "notes",
+          "label": "Technician Notes",
+          "type": "text",
+          "value": "All units within spec. Minor vibration on RTU-03 noted for next visit.",
+          "required": false
+        },
+        {
+          "key": "signature",
+          "label": "Customer Signature",
+          "type": "signature",
+          "value": "base64-placeholder-signature",
+          "required": true
+        }
+      ]
+    }
+  ],
+  "media": [
+    {
+      "id": "0f2fd50e-2a71-481e-a99a-7ee717be9c15",
+      "type": "media",
+      "vaultVersion": "1.0.0",
+      "createdAt": "2026-12-22T09:00:32.844Z",
+      "updatedAt": "2026-12-23T09:00:32.845Z",
+      "sourceSystem": "LegacyFSM-Pro",
+      "jobId": "44245384-cde3-4240-b9fd-8a1ffc305d41",
+      "filename": "rtu-01-before.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 2456789,
+      "packagePath": "",
+      "caption": "RTU-01 before filter change",
+      "capturedAt": "2026-12-22T09:00:32.844Z",
+      "capturedBy": "tech.jordan@field.example"
+    },
+    {
+      "id": "f2231c4c-a307-4f90-a0da-4192169e9ec1",
+      "type": "media",
+      "vaultVersion": "1.0.0",
+      "createdAt": "2026-12-23T09:00:32.844Z",
+      "updatedAt": "2026-12-23T09:00:32.845Z",
+      "sourceSystem": "LegacyFSM-Pro",
+      "jobId": "44245384-cde3-4240-b9fd-8a1ffc305d41",
+      "formId": "9577cf36-8dc2-4936-8dbf-132eb6a29440",
+      "filename": "rtu-01-after.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 2234567,
+      "packagePath": "",
+      "caption": "RTU-01 after filter change",
+      "capturedAt": "2026-12-23T09:00:32.844Z",
+      "capturedBy": "tech.jordan@field.example"
+    }
+  ],
+  "communications": [
+    {
+      "id": "680be802-8c89-4d34-809d-065a68cc2bdb",
+      "type": "communication",
+      "vaultVersion": "1.0.0",
+      "createdAt": "2026-12-22T09:00:32.844Z",
+      "updatedAt": "2026-12-23T09:00:32.845Z",
+      "sourceSystem": "LegacyFSM-Pro",
+      "channel": "email",
+      "direction": "outbound",
+      "jobId": "44245384-cde3-4240-b9fd-8a1ffc305d41",
+      "customerId": "5d40d4b6-36ff-44cd-a9b2-cd0324fcf820",
+      "subject": "Scheduled: HVAC PM — Building A (WO-77821)",
+      "body": "Dear Aether team,\n\nThis confirms our technician will arrive tomorrow between 08:00–12:00 for quarterly HVAC preventive maintenance on Building A rooftop units.\n\nPlease ensure roof access is available.\n\nRegards,\nField Operations",
+      "from": "ops@service-provider.example",
+      "to": [
+        "ops@aether-industrial.example"
+      ],
+      "sentAt": "2026-12-22T09:00:32.844Z",
+      "status": "delivered"
+    },
+    {
+      "id": "838e9ccc-2a37-4d85-9a53-ade213d2c771",
+      "type": "communication",
+      "vaultVersion": "1.0.0",
+      "createdAt": "2026-12-23T09:00:32.844Z",
+      "updatedAt": "2026-12-23T09:00:32.845Z",
+      "sourceSystem": "LegacyFSM-Pro",
+      "channel": "note",
+      "direction": "internal",
+      "jobId": "44245384-cde3-4240-b9fd-8a1ffc305d41",
+      "customerId": "5d40d4b6-36ff-44cd-a9b2-cd0324fcf820",
+      "body": "Customer requested digital copy of completed checklist. Form submitted and photos attached.",
+      "sentAt": "2026-12-23T09:00:32.844Z",
+      "status": "sent"
+    }
+  ],
+  "snapshots": []
+}

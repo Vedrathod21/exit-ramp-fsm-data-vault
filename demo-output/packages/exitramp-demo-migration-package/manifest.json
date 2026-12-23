@@ -1,0 +1,36 @@
+{
+  "packageId": "a4b38b85-064c-4686-ab60-ceaf0ac359de",
+  "packageVersion": "1.0.0",
+  "createdAt": "2026-12-23T09:01:25.655Z",
+  "product": "EXITRAMP FSM DATA VAULT",
+  "brand": "Cloud Dynasty",
+  "tagline": "Beyond Boundaries. Beyond Time.",
+  "sourceSystem": "LegacyFSM-Pro",
+  "targetHint": "Any modern FSM / Archive",
+  "entityCounts": {
+    "jobs": 2,
+    "customers": 2,
+    "forms": 1,
+    "media": 2,
+    "communications": 2
+  },
+  "mediaIncluded": true,
+  "schemaVersion": "2024.12.exitramp.1",
+  "files": {
+    "jobs": "data/jobs.json",
+    "customers": "data/customers.json",
+    "forms": "data/forms.json",
+    "communications": "data/communications.json",
+    "mediaIndex": "data/media-index.json",
+    "mediaFolder": "media/",
+    "snapshot": "data/snapshot.json"
+  },
+  "checksums": {
+    "data/jobs.json": "3bc1dc0cee21a09411358c3ef8acd1bf92ad9cb85c5a8c3ba35047550bf38df2",
+    "data/customers.json": "50979bb71a385b3c8cc518cc7f830bf70fdd31ebd291995f9b62286d540fa297",
+    "data/forms.json": "52be255b77692df13f85c0aa8f5d160f0e9c2e13c52d266c013b3b1eb081a16b",
+    "data/communications.json": "72e7fddd83a6314bf8ccbaa86b1782c91087f53f7affe69208bae78fc79f861e",
+    "data/media-index.json": "387371e4c8350e65350b9fdf9e8e95a174ca6581c031e5514b8c67af08e8060b",
+    "data/snapshot.json": "d8409c9ebc0fff0c111d5480be94df31e52ef57f6230de364d146223650fdf17"
+  }
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "id": "7793463f-9135-42ee-9719-151045ca50e4",
+    "type": "form",
+    "vaultVersion": "1.0.0",
+    "createdAt": "2026-12-22T09:01:13.784Z",
+    "updatedAt": "2026-12-23T09:01:13.785Z",
+    "sourceSystem": "LegacyFSM-Pro",
+    "formTemplateName": "HVAC PM Checklist v3",
+    "jobId": "7f346c64-867e-4aec-bf3f-5a2e15791563",
+    "customerId": "2c472784-52f8-46c9-9621-44ca3f0e4346",
+    "status": "submitted",
+    "submittedAt": "2026-12-23T09:01:13.784Z",
+    "submittedBy": "tech.jordan@field.example",
+    "fields": [
+      {
+        "key": "filter_condition",
+        "label": "Filter Condition",
+        "type": "select",
+        "value": "Good",
+        "required": true
+      },
+      {
+        "key": "refrigerant_ok",
+        "label": "Refrigerant Levels OK",
+        "type": "boolean",
+        "value": true,
+        "required": true
+      },
+      {
+        "key": "notes",
+        "label": "Technician Notes",
+        "type": "text",
+        "value": "All units within spec. Minor vibration on RTU-03 noted for next visit.",
+        "required": false
+      },
+      {
+        "key": "signature",
+        "label": "Customer Signature",
+        "type": "signature",
+        "value": "base64-placeholder-signature",
+        "required": true
+      }
+    ]
+  }
+]
