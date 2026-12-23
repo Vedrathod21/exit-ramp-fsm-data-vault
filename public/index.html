@@ -1864,8 +1864,17 @@
       return ((state.vault && state.vault.jobs) || []).find((j) => j.id === id) || null;
     }
 
+    function apiUrl(rawPath) {
+      if (!rawPath || typeof rawPath !== 'string') return rawPath;
+      if (!rawPath.startsWith('/api/') || rawPath.startsWith('/api/index.js')) return rawPath;
+      const qIdx = rawPath.indexOf('?');
+      const pathPart = (qIdx >= 0 ? rawPath.slice(0, qIdx) : rawPath).replace(/^\/api\//, '');
+      const restQuery = qIdx >= 0 ? rawPath.slice(qIdx + 1) : '';
+      return '/api/index.js?__p=' + encodeURIComponent(pathPart) + (restQuery ? '&' + restQuery : '');
+    }
+
     async function apiFetch(url, options = {}) {
-      const res = await fetch(url, {
+      const res = await fetch(apiUrl(url), {
         headers: options.body ? { 'Content-Type': 'application/json' } : undefined,
         ...options,
       });
@@ -1986,7 +1995,7 @@
         return frame;
       }
       const img = el('img', {
-        src,
+        src: apiUrl(src),
         alt,
         referrerPolicy: 'no-referrer',
         loading: 'lazy',
@@ -2351,7 +2360,7 @@
                 media.map((m) =>
                   el('div', { className: 'drawer-photo' }, [
                     m.previewUrl
-                      ? el('img', { src: m.previewUrl, alt: m.caption || m.filename, referrerPolicy: 'no-referrer' })
+                      ? el('img', { src: apiUrl(m.previewUrl), alt: m.caption || m.filename, referrerPolicy: 'no-referrer' })
                       : el('div', { className: 'media-frame', style: 'border-radius:8px; border:1px solid var(--cd-border); margin-bottom:6px;' }, [
                           el('div', { className: 'media-fallback', textContent: m.filename }),
                         ]),
@@ -2526,7 +2535,7 @@
             }),
           ]),
           el('div', { style: 'display:flex; gap:10px; flex-wrap:wrap;' }, [
-            el('a', { className: 'btn', href: '/api/vault/export/jobs.csv', textContent: 'Export CSV' }),
+            el('a', { className: 'btn', href: apiUrl('/api/vault/export/jobs.csv'), textContent: 'Export CSV' }),
             el('button', { type: 'button', className: 'btn primary', textContent: 'Add Job', onClick: openAddJobDrawer }),
           ]),
         ]),
@@ -2679,7 +2688,7 @@
             el('p', { className: 'section-sub', textContent: 'Portable customer directory preserving source IDs and service notes.' }),
           ]),
           el('div', { style: 'display:flex; gap:10px; flex-wrap:wrap;' }, [
-            el('a', { className: 'btn', href: '/api/vault/export/customers.csv', textContent: 'Export CSV' }),
+            el('a', { className: 'btn', href: apiUrl('/api/vault/export/customers.csv'), textContent: 'Export CSV' }),
             el('button', { type: 'button', className: 'btn primary', textContent: 'Add Customer', onClick: openAddCustomerDrawer }),
           ]),
         ]),
@@ -2836,7 +2845,7 @@
             el('p', { className: 'section-sub', textContent: 'Structured field responses preserved intact instead of flattened PDFs.' }),
           ]),
           el('div', { style: 'display:flex; gap:10px; flex-wrap:wrap;' }, [
-            el('a', { className: 'btn', href: '/api/vault/export/forms.csv', textContent: 'Export CSV' }),
+            el('a', { className: 'btn', href: apiUrl('/api/vault/export/forms.csv'), textContent: 'Export CSV' }),
             el('button', { type: 'button', className: 'btn primary', textContent: 'Add Form', onClick: openAddFormDrawer }),
           ]),
         ]),
@@ -2986,7 +2995,7 @@
             }),
           ]),
           el('div', { style: 'display:flex; gap:10px; flex-wrap:wrap;' }, [
-            el('a', { className: 'btn', href: '/api/vault/export/media.csv', textContent: 'Export Index CSV' }),
+            el('a', { className: 'btn', href: apiUrl('/api/vault/export/media.csv'), textContent: 'Export Index CSV' }),
             el('button', { type: 'button', className: 'btn primary', textContent: 'Upload Media', onClick: openUploadMediaDrawer }),
           ]),
         ]),
@@ -3025,7 +3034,7 @@
                       m.previewUrl
                         ? el('a', {
                             className: 'btn sm',
-                            href: m.previewUrl + '?download=1',
+                            href: apiUrl(m.previewUrl + '?download=1'),
                             textContent: 'Download',
                           })
                         : null,
@@ -3139,7 +3148,7 @@
             el('p', { className: 'section-sub', textContent: 'Archived emails, SMS threads, call logs, and internal notes linked to jobs.' }),
           ]),
           el('div', { style: 'display:flex; gap:10px; flex-wrap:wrap;' }, [
-            el('a', { className: 'btn', href: '/api/vault/export/communications.csv', textContent: 'Export CSV' }),
+            el('a', { className: 'btn', href: apiUrl('/api/vault/export/communications.csv'), textContent: 'Export CSV' }),
             el('button', { type: 'button', className: 'btn primary', textContent: 'Log Message', onClick: openAddCommDrawer }),
           ]),
         ]),
@@ -3680,7 +3689,7 @@
                     }),
                     el('a', {
                       className: 'btn primary sm',
-                      href: '/api/packages/' + encodeURIComponent(pkg.name) + '/download.zip',
+                      href: apiUrl('/api/packages/' + encodeURIComponent(pkg.name) + '/download.zip'),
                       textContent: 'Download ZIP',
                     }),
                   ]),
@@ -3707,10 +3716,12 @@
                       onClick: async () => {
                         try {
                           const res = await fetch(
-                            '/api/packages/' +
-                              encodeURIComponent(pkg.name) +
-                              '/files/' +
-                              rel.split('/').map(encodeURIComponent).join('/')
+                            apiUrl(
+                              '/api/packages/' +
+                                encodeURIComponent(pkg.name) +
+                                '/files/' +
+                                rel.split('/').map(encodeURIComponent).join('/')
+                            )
                           );
                           if (!res.ok) throw new Error('Unable to read file');
                           state.selectedFileLabel = pkg.name + '/' + rel;
@@ -4540,12 +4551,12 @@
           el('div', { style: 'display:flex; gap:10px; flex-wrap:wrap;' }, [
             el('a', {
               className: 'btn',
-              href: '/api/reports/master.docx',
+              href: apiUrl('/api/reports/master.docx'),
               textContent: 'Download Report (DOCX)',
             }),
             el('a', {
               className: 'btn primary',
-              href: '/api/reports/master.pdf',
+              href: apiUrl('/api/reports/master.pdf'),
               textContent: 'Download Report (PDF)',
             }),
           ]),

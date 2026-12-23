@@ -1613,7 +1613,21 @@ async function requestListener(req, res) {
     ensureInitialized();
     const proto = String(req.headers['x-forwarded-proto'] || 'http').split(',')[0].trim();
     const host = String(req.headers['x-forwarded-host'] || req.headers.host || 'localhost').split(',')[0].trim();
-    const url = new URL(req.url || '/', `${proto}://${host}`);
+    let url = new URL(req.url || '/', `${proto}://${host}`);
+    if (url.pathname === '/api/index.js' || url.pathname === '/api/index') {
+      const rawP = url.searchParams.get('__p');
+      if (rawP && !rawP.startsWith('//') && !rawP.includes('$1') && !rawP.includes(':path')) {
+        const cleanSub = rawP.replace(/^\/+/, '').replace(/^api\/+/, '');
+        if (cleanSub && cleanSub !== 'index.js' && cleanSub !== 'index') {
+          const nextParams = new URLSearchParams(url.searchParams);
+          nextParams.delete('__p');
+          const nextQs = nextParams.toString();
+          const nextUrl = '/api/' + cleanSub + (nextQs ? '?' + nextQs : '');
+          req.url = nextUrl;
+          url = new URL(nextUrl, `${proto}://${host}`);
+        }
+      }
+    }
     const pathname = url.pathname;
 
     if (pathname.startsWith('/api/')) {

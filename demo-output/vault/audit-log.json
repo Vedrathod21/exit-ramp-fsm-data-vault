@@ -155,5 +155,35 @@
     },
     "prevHash": "cea5c6290b9a9af2ccd4b2fc58ebf24c3d9c86403252825e7b7b0bf5b9d58911",
     "hash": "b6a39086905bccee718f95ce667f1f1991fea454d9e9391e9f01d33f2c8fd10e"
+  },
+  {
+    "seq": 11,
+    "id": "c95e71c7-493e-444d-a1d1-49b8da13bd91",
+    "timestamp": "2026-12-23T10:02:34.444Z",
+    "action": "report.downloaded",
+    "actor": "local-operator",
+    "targetType": "report",
+    "targetId": "master.docx",
+    "outcome": "success",
+    "details": {
+      "bytes": 10064
+    },
+    "prevHash": "b6a39086905bccee718f95ce667f1f1991fea454d9e9391e9f01d33f2c8fd10e",
+    "hash": "92f1e65321b901b7f5577424024738cafff4592ca2c6837c95ef1757232b7154"
+  },
+  {
+    "seq": 12,
+    "id": "8b5ed964-087e-434e-94cb-9f97e16917eb",
+    "timestamp": "2026-12-23T10:02:34.450Z",
+    "action": "report.downloaded",
+    "actor": "local-operator",
+    "targetType": "report",
+    "targetId": "master.pdf",
+    "outcome": "success",
+    "details": {
+      "bytes": 6556
+    },
+    "prevHash": "92f1e65321b901b7f5577424024738cafff4592ca2c6837c95ef1757232b7154",
+    "hash": "03af4fdc1c95053dfbf2a4a1ed3740af417df89a79ff2020fbc5f040d3941fad"
   }
 ]
