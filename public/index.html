@@ -4835,6 +4835,8 @@
     }, { passive: true });
     window.addEventListener('resize', updateScrollProgress, { passive: true });
 
+    renderNav();
+    renderBreadcrumb();
     loadAll().then(updateScrollProgress).catch((err) => showNotice('Failed to load vault: ' + err.message, 'error'));
   </script>
 </body>

@@ -1604,7 +1604,8 @@ async function handleApi(req, res, pathname, url) {
     });
   }
 
-  return sendError(res, 404, 'API route not found');
+  const safePath = String(pathname || '').replace(/[^\w\-./]/g, '').slice(0, 120);
+  return sendJson(res, 404, { error: 'API route not found (' + safePath + ')', path: safePath });
 }
 
 async function requestListener(req, res) {
