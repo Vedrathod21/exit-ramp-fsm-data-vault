@@ -4,9 +4,12 @@
   "description": "EXITRAMP FSM DATA VAULT — Vendor-neutral continuous backup & one-click migration packages for Field Service Management. Cloud Dynasty product.",
   "main": "lib/vault.js",
   "scripts": {
+    "dev": "node server.js",
+    "build": "node --check server.js && node --check lib/vault.js && node --check lib/migration-package.js && node --check lib/sample-data.js && node --check lib/run-demo.js && node --check lib/run-tests.js",
+    "lint": "node --check server.js && node --check lib/vault.js && node --check lib/migration-package.js && node --check lib/sample-data.js",
     "demo": "node lib/run-demo.js",
     "test": "node lib/run-tests.js",
-    "start": "node lib/run-demo.js"
+    "start": "node server.js"
   },
   "keywords": ["fsm", "field-service", "data-portability", "backup", "migration", "vendor-neutral", "cloud-dynasty", "exitramp"],
   "author": "Cloud Dynasty",
